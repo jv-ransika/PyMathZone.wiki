@@ -1,5 +1,5 @@
 
-- ### Matrix Class:
+- ### [Matrix Class](https://github.com/JvgRansika/PyMathZone/wiki/Matrix):
   - Represents a matrix as a two-dimensional array of numerical values.
   - Supports a wide range of operations, including:
     - Creating matrices
